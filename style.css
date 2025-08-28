@@ -1,0 +1,65 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  .container {
+    text-align: center;
+    background: #fff;
+    padding: 20px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  h1 {
+    margin-bottom: 20px;
+    color: #555;
+  }
+  
+  .quote-box {
+    margin: 20px 0;
+    padding: 20px;
+    border-left: 4px solid #007bff;
+    font-style: italic;
+    background: #f9f9f9;
+    border-radius: 5px;
+  }
+  
+button {
+  background-color: rgb(237, 87, 87);
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+  font-size: medium;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+
+  /* 🔥 Nice box shadow */
+  box-shadow: 0 4px 10px rgba(237, 87, 87, 0.5);
+}
+
+/* Hover effect */
+button:hover {
+  background-color: rgb(220, 70, 70);
+
+  /* 🌟 Stronger shadow for "lift" effect */
+  box-shadow: 0 8px 20px rgba(237, 87, 87, 0.7);
+  transform: translateY(-3px); /* Slight lift */
+}
+
+/* Active (when clicked) */
+button:active {
+  transform: translateY(-1px); /* Small push down */
+  box-shadow: 0 4px 10px rgba(237, 87, 87, 0.5);
+}
+  
+
+  
